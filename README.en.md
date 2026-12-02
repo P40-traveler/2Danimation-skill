@@ -48,6 +48,6 @@ This skill has been tested in Codex with GPT-6.2 series models. Other agents and
 
 ## Copyright and license
 
-Copyright © 2026 P40-traveler and contributors. The original skill instructions, documentation, and Python code are available under the [Apache License 2.0](LICENSE).
+Copyright © 2026 P40-traveler and contributors. The original skill instructions, documentation, and Python code are available under the [MIT License](LICENSE).
 
-The character designs shown in the examples belong to their respective rights holders, including Kuro Games and A-SOUL Official. The artwork and animations in `examples/` are outside the project's Apache license grant and are shown here for non-commercial study and technical demonstration. Commercial use requires permission from the relevant rights holders.
+The character designs shown in the examples belong to their respective rights holders, including Kuro Games and A-SOUL Official. The artwork and animations in `examples/` are outside the project's MIT license grant and are shown here for non-commercial study and technical demonstration. Commercial use requires permission from the relevant rights holders.

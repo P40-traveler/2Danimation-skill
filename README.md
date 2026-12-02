@@ -46,6 +46,6 @@ Codex 会先请你选择像素身高和头身比。默认档为 80 px、约 4.25
 
 ## 版权声明
 
-版权所有 © 2026 P40-traveler 及贡献者。本仓库原创的技能文档和 Python 脚本采用 [Apache License 2.0](LICENSE)。
+版权所有 © 2026 P40-traveler 及贡献者。本仓库原创的技能文档和 Python 脚本采用 [MIT 许可证](LICENSE)。
 
 示例动画中的角色形象及相关知识产权分别归 Kuro Games（库洛游戏）和 A-SOUL Official 等相应权利人所有。上述开源许可不涵盖 `examples/` 中的角色素材和动画。这些示例仅作非商业学习与技术演示，商业使用须另行取得相应权利人的授权。
