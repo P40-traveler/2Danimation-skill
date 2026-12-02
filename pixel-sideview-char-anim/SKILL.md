@@ -1,6 +1,9 @@
 ---
 name: pixel-sideview-char-anim
-description: 从角色参考图、透明像素母版或分层素材制作和修改 2D 横版像素游戏角色动画。用拆件、转面补画、骨架和深度合成制作正式像素帧，交付动画预览、透明序列帧或图集。
+description: >-
+  从角色参考图、透明像素母版或分层素材制作和修改 2D 横版像素游戏角色动画。用拆件、转面补画、骨架和深度合成制作正式像素帧，交付动画预览、透明序列帧或图集。
+  Create and edit side-scrolling pixel art animations from character references, transparent sprites, or layered artwork.
+  Rig the parts, draw missing views, and export animated previews, transparent frames, or sprite sheets.
 ---
 
 # 横版像素角色动作制作
