@@ -18,11 +18,15 @@ A Codex skill for animating characters in side-scrolling games. Start with a ref
 
 ## Make a first animation
 
-Open the project in Codex, attach your artwork, and describe the motion and the files you need.
+Open the project in Codex. You can start with just a character reference and decide on a motion later. For example, attach your illustration and send this first message.
 
-> Use `$pixel-sideview-char-anim` to animate the attached character running two steps forward, stopping, and looking back. Show me the base sprite and wait for my approval before animating it. Deliver a GIF at normal speed and a transparent PNG sequence.
+> Use `$pixel-sideview-char-anim` to make a transparent, right-facing base sprite from this reference. Show it to me at native size and enlarged, then pause so I can review it.
 
-For an illustration, choose a native sprite height and body proportion. The presets are 80 px at about 4.25 heads tall and 160 px at about 5 heads tall. Custom proportions are supported. Codex shows the base sprite at native size and enlarged so you can decide whether to clean up stray pixels. An existing pixel sprite keeps its size and proportions and goes straight to the cutout stage.
+The presets are 80 px at about 4.25 heads tall and 160 px at about 5 heads tall. You can also choose a custom height and proportion. Use the previews to request changes to the silhouette, clothing details, or stray pixels. Once you're happy with the sprite, send a second message with the action and output files you want.
+
+> Use this version. Have the character run two steps forward, stop, and look back. Deliver a GIF at normal speed and a transparent PNG sequence.
+
+If you already know the motion, you can include it with the reference in your first message. If you have an approved pixel sprite, Codex can go straight to cutting it into parts at its existing size and proportions.
 
 The full workflow and motion reference notes are available in Chinese. [Skill workflow](pixel-sideview-char-anim/SKILL.md) · [Motion reference index](pixel-sideview-char-anim/references/motion-direction.md)
 
@@ -36,8 +40,12 @@ The full workflow and motion reference notes are available in Chinese. [Skill wo
 | --- | --- |
 | ![A character chases a retreating dummy with low and airborne kicks.](examples/dummy-chase.gif) | ![A winged character hovers as animals charge across a forest clearing.](examples/forest-spirit-combo.gif) |
 
+## Testing and contributions
+
+This skill has been tested in Codex with GPT-6.2 series models. Other agents and model families have yet to be tested. Pull requests are welcome, including fixes and compatibility reports. If you try a different setup, the agent, model, and steps you used will help others reproduce the result.
+
 ## Copyright and license
 
-The original skill instructions, documentation, and Python code are available under the [MIT License](LICENSE).
+Copyright © 2026 P40-traveler and contributors. The original skill instructions, documentation, and Python code are available under the [Apache License 2.0](LICENSE).
 
-The character designs shown in the examples belong to their respective rights holders, including Kuro Games and A-SOUL Official. The artwork and animations in `examples/` are outside the MIT license grant and are shown here for non-commercial study and technical demonstration. Commercial use requires permission from the relevant rights holders.
+The character designs shown in the examples belong to their respective rights holders, including Kuro Games and A-SOUL Official. The artwork and animations in `examples/` are outside the project's Apache license grant and are shown here for non-commercial study and technical demonstration. Commercial use requires permission from the relevant rights holders.

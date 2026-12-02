@@ -18,11 +18,15 @@ python -m pip install numpy Pillow
 
 ## 制作第一段动画
 
-在 Codex 中打开目标项目，附上角色图，写明角色要做什么，以及你想拿到哪些文件。
+在 Codex 中打开目标项目。动作还没定时，可以只附角色参考图，先把像素母版做到满意。例如先发这样一条消息。
 
-> 用 `$pixel-sideview-char-anim` 让图中的角色向前跑两步，停住后回头看。先给我看像素母版，等我确认再做动作。最后交付原速 GIF 和透明 PNG 序列。
+> 用 `$pixel-sideview-char-anim` 把这张参考图做成朝右站立的透明像素母版。先给我看原生大小和放大图，这一步做到母版就停。
 
-如果提供的是参考图，Codex 会先请你选择角色身高和头身比。默认档为 80 px、约 4.25 头身，中等精度档为 160 px、约 5 头身，也支持自定义。母版完成后，你可以看原大和放大预览，再决定是否整理零散像素。如果已经有定稿的透明像素母版，可以直接从拆件开始。[完整流程](pixel-sideview-char-anim/SKILL.md) · [动作专题索引](pixel-sideview-char-anim/references/motion-direction.md)
+Codex 会先请你选择像素身高和头身比。默认档为 80 px、约 4.25 头身，中等精度档为 160 px、约 5 头身，也支持自定义。看到母版后，可以指出想调整的地方，例如保留眼睛的高光、整理袖口的杂色。对外形和细节满意后，再发一条消息描述动作和交付格式。
+
+> 就用这版母版。让角色向前跑两步，停住后回头看。最后给我原速 GIF 和透明 PNG 序列。
+
+如果已经想好了动作，也可以在发参考图时一并描述，并说明希望在哪一步看预览。已有定稿的透明像素母版时，直接附上即可从拆件开始。[完整流程](pixel-sideview-char-anim/SKILL.md) · [动作专题索引](pixel-sideview-char-anim/references/motion-direction.md)
 
 ## 更多动画示例
 
@@ -34,8 +38,12 @@ python -m pip install numpy Pillow
 | --- | --- |
 | ![角色用低踢和空中踢击追上后退的假人](examples/dummy-chase.gif) | ![有翼角色停在空中，兽群从林间奔过](examples/forest-spirit-combo.gif) |
 
+## 测试环境与贡献
+
+本项目在 Codex 中使用 GPT-6.2 系列模型进行了测试。其他 Agent 或模型环境尚未测试。欢迎提交 PR，无论是补充其他环境的实测结果、改进动作制作流程，还是修正文档。
+
 ## 版权声明
 
-本仓库原创的技能文档和 Python 脚本采用 [MIT 许可证](LICENSE)。
+版权所有 © 2026 P40-traveler 及贡献者。本仓库原创的技能文档和 Python 脚本采用 [Apache License 2.0](LICENSE)。
 
-示例动画中的角色形象及相关知识产权分别归 Kuro Games（库洛游戏）和 A-SOUL Official 等相应权利人所有。`examples/` 中的角色素材和动画仅作非商业学习与技术演示。MIT 许可范围不含这些示例素材。商业使用须另行取得相应权利人的授权。
+示例动画中的角色形象及相关知识产权分别归 Kuro Games（库洛游戏）和 A-SOUL Official 等相应权利人所有。上述开源许可不涵盖 `examples/` 中的角色素材和动画。这些示例仅作非商业学习与技术演示，商业使用须另行取得相应权利人的授权。
