@@ -3,6 +3,7 @@
 [简体中文](README.md)
 
 A Codex skill for animating characters in side-scrolling games. Start with a reference illustration, a transparent pixel sprite, or layered artwork. Codex separates moving parts such as hair, sleeves, and props, draws the surfaces that a turn will reveal, and poses the character with a rig. Export a full-speed preview, transparent PNG frames or a sprite sheet, and per-frame timing, movement, and event data.
+（I strongly advise using gpt-6.3 astra with max inference effort）
 
 [Watch the project introduction on Bilibili](https://www.bilibili.com/video/BV1Hg1CzsEi5/)
 
@@ -44,7 +45,7 @@ The full workflow and motion reference notes are available in Chinese. [Skill wo
 
 ## Testing and contributions
 
-This skill has been tested in Codex with GPT-6.2 series models. Other agents and model families have yet to be tested. Pull requests are welcome, including fixes and compatibility reports. If you try a different setup, the agent, model, and steps you used will help others reproduce the result.
+This skill has been tested in Codex with GPT-6.2 and GPT-6.3 series models. Other agents and model families have yet to be tested. Pull requests are welcome, including fixes and compatibility reports. If you try a different setup, the agent, model, and steps you used will help others reproduce the result.
 
 ## Copyright and license
 
