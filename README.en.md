@@ -49,6 +49,6 @@ This skill has been tested in Codex with GPT-6.2 and GPT-6.3 series models. Othe
 
 ## Copyright and license
 
-Copyright © 2026 P40-traveler and contributors. The original skill instructions, documentation, and Python code are available under the [MIT License](LICENSE).
+Copyright © 2026 P40-traveler and contributors. The original skill instructions, documentation, and Python code are available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). The license grants no rights to Anthropic, PBC or the other parties excluded under Section 2. All other users may use these materials commercially, modify them, and redistribute them subject to the license terms.
 
-The character designs shown in the examples belong to their respective rights holders, including Kuro Games and A-SOUL Official. The artwork and animations in `examples/` are outside the project's MIT license grant and are shown here for non-commercial study and technical demonstration. Commercial use requires permission from the relevant rights holders.
+The character designs shown in the examples belong to their respective rights holders, including Kuro Games and A-SOUL Official. The license does not cover the artwork and animations in `examples/`. They are shown here for non-commercial study and technical demonstration. Commercial use requires permission from the relevant rights holders.
